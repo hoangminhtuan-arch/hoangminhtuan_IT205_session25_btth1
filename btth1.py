@@ -81,20 +81,6 @@ class BankAccount:
             f"Phí giao dịch: "
             f"{BankAccount.transaction_fee:,} VND"
         )
-
-
-
-def show_menu():
-    print("===== VIETCOMBANK DIGIBANK SIMULATOR =====")
-    print("1. Mở tài khoản mới")
-    print("2. Xem thông tin tài khoản")
-    print("3. Giao dịch Nạp / Rút tiền")
-    print("4. Cập nhật Tên chủ tài khoản")
-    print("5. Đổi phí giao dịch hệ thống")
-    print("6. Thoát chương trình")
-    print("==========================================")
-
-
 def create_account():
     print("--- MỞ TÀI KHOẢN MỚI ---")
 
